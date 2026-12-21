@@ -1,0 +1,123 @@
+{
+    "model":  "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+    "revision":  "3fd47b689ebdc2e160b537717cae869a85e1811a",
+    "lastModified":  "2026-12-21T00:34:32.000Z",
+    "license":  "apache-2.0",
+    "files":  [
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-BF16.gguf",
+                      "bytes":  55725521120,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-NVFP4.gguf",
+                      "bytes":  16358746144,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-Q8_0.gguf",
+                      "bytes":  29612982336,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-IQ2_M.gguf",
+                      "bytes":  12251578656,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-IQ2_XS.gguf",
+                      "bytes":  11508309792,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-IQ2_XXS.gguf",
+                      "bytes":  10740580128,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-IQ3_M.gguf",
+                      "bytes":  13354025248,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-IQ3_XXS.gguf",
+                      "bytes":  13124419872,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-IQ4_XS.gguf",
+                      "bytes":  15678766368,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-Q2_K_XL.gguf",
+                      "bytes":  12439331104,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-Q3_K_XL.gguf",
+                      "bytes":  14115152160,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-Q4_K_XL.gguf",
+                      "bytes":  15686273120,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-Q5_K_L.gguf",
+                      "bytes":  19768552224,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-Q5_K_M.gguf",
+                      "bytes":  19194299168,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-Q5_K_XL.gguf",
+                      "bytes":  21777060128,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "Muse-Glimmer-1.5-30B-UD-Q6_K_XL.gguf",
+                      "bytes":  26245435936,
+                      "kind":  "model"
+                  },
+                  {
+                      "name":  "dflash-Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+                      "bytes":  1883987232,
+                      "kind":  "drafter"
+                  },
+                  {
+                      "name":  "dflash/dflash-Muse-Glimmer-1.5-30B-BF16.gguf",
+                      "bytes":  5558099616,
+                      "kind":  "drafter"
+                  },
+                  {
+                      "name":  "dflash/dflash-Muse-Glimmer-1.5-30B-NVFP4.gguf",
+                      "bytes":  1883991360,
+                      "kind":  "drafter"
+                  },
+                  {
+                      "name":  "dflash/dflash-Muse-Glimmer-1.5-30B-Q8_0.gguf",
+                      "bytes":  2959526912,
+                      "kind":  "drafter"
+                  },
+                  {
+                      "name":  "mmproj-Muse-Glimmer-1.5-30B-BF16.gguf",
+                      "bytes":  3852786720,
+                      "kind":  "projector"
+                  },
+                  {
+                      "name":  "mmproj-Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+                      "bytes":  1664293824,
+                      "kind":  "projector"
+                  },
+                  {
+                      "name":  "mmproj-Muse-Glimmer-1.5-30B-Q8_0.gguf",
+                      "bytes":  2055298080,
+                      "kind":  "projector"
+                  }
+              ]
+}
